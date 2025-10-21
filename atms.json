@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Kapitalbank ATM",
+    "location": [
+      41.32,
+      69.27
+    ]
+  },
+  {
+    "name": "Asaka Bank ATM",
+    "location": [
+      41.3275,
+      69.2813
+    ]
+  },
+  {
+    "name": "Xalq Bank ATM",
+    "location": [
+      41.3111,
+      69.2797
+    ]
+  }
+]
